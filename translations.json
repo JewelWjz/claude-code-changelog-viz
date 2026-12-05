@@ -1583,6 +1583,10 @@
     "en": "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic’s Enterprise Admin Console,",
     "zh": "在 Claude Code 从 Anthropic 的企业管理控制台中管理的组织应用的设置中添加了钩子和状态行，"
   },
+  "2.1.337": {
+    "en": "Added overflowY=\"scroll\" for a mod’s pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod’s M",
+    "zh": "为模组窗格添加了 overflowY=\"scroll\" ，解绑了 ui.key 中的和弦，为正在进行的进度添加了旋转图标，并在模组的 M 中添加了可点击的文件路径"
+  },
   "2.1.34": {
     "en": "Fixed a crash when agent teams setting changed between renders",
     "zh": "修复了代理团队设置在渲染之间更改时的崩溃"
