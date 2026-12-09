@@ -1595,6 +1595,10 @@
     "en": "Fixed a crash when agent teams setting changed between renders",
     "zh": "修复了代理团队设置在渲染之间更改时的崩溃"
   },
+  "2.1.340": {
+    "en": "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
+    "zh": "在托管设置中添加了 lockedEffortLevel，以便管理员可以锁定其组织的投入度级别"
+  },
   "2.1.36": {
     "en": "Fast mode is now available for Opus 4.6. Learn more at https://code.claude.com/docs/en/fast-mode",
     "zh": "快速模式现在可用于Opus 4.6。如需了解更多信息，请访问https://code.claude.com/docs/en/fast-mode"
