@@ -1599,6 +1599,10 @@
     "en": "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
     "zh": "在托管设置中添加了 lockedEffortLevel，以便管理员可以锁定其组织的投入度级别"
   },
+  "2.1.341": {
+    "en": "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
+    "zh": "添加了 customHeadersHelper，这是用于将 HTTP 标头添加到模型请求的命令设置，适用于需要短时令牌的网关"
+  },
   "2.1.36": {
     "en": "Fast mode is now available for Opus 4.6. Learn more at https://code.claude.com/docs/en/fast-mode",
     "zh": "快速模式现在可用于Opus 4.6。如需了解更多信息，请访问https://code.claude.com/docs/en/fast-mode"
