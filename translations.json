@@ -1607,6 +1607,10 @@
     "en": "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don’t run again",
     "zh": "新增了一种恢复失败或已停止工作流的方法：在/workflows中按p键。已完成的代理不会再次运行"
   },
+  "2.1.346": {
+    "en": "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
+    "zh": "为 macOS 添加了 sandbox.allowNewRepositories：启用此选项后，沙盒中的命令可以在您的项目内克隆或创建 Git 仓库"
+  },
   "2.1.36": {
     "en": "Fast mode is now available for Opus 4.6. Learn more at https://code.claude.com/docs/en/fast-mode",
     "zh": "快速模式现在可用于Opus 4.6。如需了解更多信息，请访问https://code.claude.com/docs/en/fast-mode"
