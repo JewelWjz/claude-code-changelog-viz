@@ -1611,6 +1611,14 @@
     "en": "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
     "zh": "为 macOS 添加了 sandbox.allowNewRepositories：启用此选项后，沙盒中的命令可以在您的项目内克隆或创建 Git 仓库"
   },
+  "2.1.347": {
+    "en": "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps",
+    "zh": "添加了/eval-builder （付费版Claude套餐的测试版），用于测试您过去的拉取请求中的/code-review ，并查看REVIEW.md的更改是否有帮助"
+  },
+  "2.1.348": {
+    "en": "Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image",
+    "zh": "已将附件添加到 UserPromptSubmit 钩子的输入中：与提示一起发送的图像和文档，每个图像都有一个文件路径"
+  },
   "2.1.36": {
     "en": "Fast mode is now available for Opus 4.6. Learn more at https://code.claude.com/docs/en/fast-mode",
     "zh": "快速模式现在可用于Opus 4.6。如需了解更多信息，请访问https://code.claude.com/docs/en/fast-mode"
