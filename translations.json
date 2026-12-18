@@ -1619,6 +1619,22 @@
     "en": "Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image",
     "zh": "已将附件添加到 UserPromptSubmit 钩子的输入中：与提示一起发送的图像和文档，每个图像都有一个文件路径"
   },
+  "2.1.349": {
+    "en": "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedbac",
+    "zh": "新增了订阅来自 MCP 服务器的事件（Pro、Max 和 Ultra 版可选择加入测试版）。请参阅 https://code.claude.com/docs/en/mcp，并分享反馈"
+  },
+  "2.1.350": {
+    "en": "Bug fixes and reliability improvements",
+    "zh": "错误修正和改善"
+  },
+  "2.1.351": {
+    "en": "Bug fixes and reliability improvements",
+    "zh": "错误修正和改善"
+  },
+  "2.1.352": {
+    "en": "Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each f",
+    "zh": "添加了 /code-review --stack ，以便在一次运行中审核一个分支及其堆叠的分支，并将结果按分支分组。使用 --comment 时，每个 f"
+  },
   "2.1.36": {
     "en": "Fast mode is now available for Opus 4.6. Learn more at https://code.claude.com/docs/en/fast-mode",
     "zh": "快速模式现在可用于Opus 4.6。如需了解更多信息，请访问https://code.claude.com/docs/en/fast-mode"
