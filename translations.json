@@ -1655,6 +1655,10 @@
     "en": "Bug fixes and reliability improvements",
     "zh": "错误修正和改善"
   },
+  "2.1.358": {
+    "en": "Windows: Improved auto mode to check an rm in Git Bash whose target isn’t written out, such as cd out && rm -rf *, instead of asking or refu",
+    "zh": "Windows：改进了自动模式，以检查 Git Bash 中目标未写出的 rm 命令，例如 cd out && rm -rf *，而不是询问或拒绝。"
+  },
   "2.1.36": {
     "en": "Fast mode is now available for Opus 4.6. Learn more at https://code.claude.com/docs/en/fast-mode",
     "zh": "快速模式现在可用于Opus 4.6。如需了解更多信息，请访问https://code.claude.com/docs/en/fast-mode"
